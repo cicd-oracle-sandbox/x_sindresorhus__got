@@ -1,0 +1,4 @@
+upstream: https://github.com/sindresorhus/got
+commit: a4482a54eb67bce79552f9f1ea0a3dcef7585991
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
